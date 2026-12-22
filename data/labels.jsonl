@@ -1,0 +1,48 @@
+{"query_id": "Q1-en-original", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q1-fr-original", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q1-de-original", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q1-lb-original", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q2-en-original", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q2-fr-original", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q2-de-original", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q2-lb-original", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q3-en-original", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q3-fr-original", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q3-de-original", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q3-lb-original", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q4-en-original", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q4-fr-original", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q4-de-original", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q4-lb-original", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q5-en-original", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q5-fr-original", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q5-de-original", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q5-lb-original", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q6-en-original", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}
+{"query_id": "Q6-fr-original", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}
+{"query_id": "Q6-de-original", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}
+{"query_id": "Q6-lb-original", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}
+{"query_id": "Q1-en-paraphrase", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q1-fr-paraphrase", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q1-de-paraphrase", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q1-lb-paraphrase", "answerable": true, "gold_doc_id": "M17-B", "reference_answer": "250 operating hours. The 400-hour English edition is retired."}
+{"query_id": "Q2-en-paraphrase", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q2-fr-paraphrase", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q2-de-paraphrase", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q2-lb-paraphrase", "answerable": true, "gold_doc_id": "EXP-3", "reference_answer": "Gate C for incoming deliveries after 16:00."}
+{"query_id": "Q3-en-paraphrase", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q3-fr-paraphrase", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q3-de-paraphrase", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q3-lb-paraphrase", "answerable": true, "gold_doc_id": "OUT-2", "reference_answer": "Cabinet B2, drawer 4 (undamaged calibration gauge)."}
+{"query_id": "Q4-en-paraphrase", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q4-fr-paraphrase", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q4-de-paraphrase", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q4-lb-paraphrase", "answerable": true, "gold_doc_id": "QH-4", "reference_answer": "Only the quality lead can authorise release."}
+{"query_id": "Q5-en-paraphrase", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q5-fr-paraphrase", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q5-de-paraphrase", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q5-lb-paraphrase", "answerable": true, "gold_doc_id": "LAG-6", "reference_answer": "18 units of S-24. The 60-unit figure is the order quantity."}
+{"query_id": "Q6-en-paraphrase", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}
+{"query_id": "Q6-fr-paraphrase", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}
+{"query_id": "Q6-de-paraphrase", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}
+{"query_id": "Q6-lb-paraphrase", "answerable": false, "gold_doc_id": null, "reference_answer": "No warranty duration is stated. A maintenance interval is not a warranty."}

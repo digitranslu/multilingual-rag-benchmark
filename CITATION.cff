@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Cite the benchmark version you used.
+type: software
+title: Multilingual retrieval under paraphrase in English, French, German and Luxembourgish
+version: 1.0.0
+date-released: '2026-12-22'
+authors:
+- name: Digital Transformation Luxembourg Sàrl-s
+license: MIT
+repository-code: https://github.com/digitranslu/multilingual-rag-benchmark
+url: https://digitrans.lu/blog/multilingual-rag-test-luxembourg/
+abstract: We ask whether a retrieval system finds the same current page under two
+  formulations of a workplace question. In a fictional eight-page collection, five
+  answerable facts are queried in four languages. The correct page ranked first for
+  both wordings in nine of 20 pairs with the original hybrid setup and in 14 with
+  a current-only pool and multilingual headings. Complete cited answers to the original
+  questions changed from 17 to 16. A separate four-query diagnostic examines column
+  labels. Code reproduces lexical retrieval and regrades archived rankings. These
+  cases measure wording sensitivity within one fixture.
+keywords:
+- multilingual
+- information-retrieval
+- rag
+- luxembourgish
+- bm25
+- benchmark
