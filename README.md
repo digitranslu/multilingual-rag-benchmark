@@ -4,7 +4,7 @@ Ask when to inspect a pump. The retired English card says **400 hours**. The cur
 
 This small, multilingual document retrieval benchmark has eight fictional one-page PDFs, 48 questions in English, French, German and Luxembourgish, and an answer key kept outside the corpus. Five answerable facts × four languages give **20 pairs**. A sixth question tests whether an assistant invents a warranty duration.
 
-[Read the research note](study.pdf) · [Original experiment and walkthrough](https://digitrans.lu/blog/multilingual-rag-test-luxembourg/) · [Inspect all 60 hybrid pairs](https://digitrans.lu/downloads/multilingual-rag/paired-retrieval.csv)
+[Read the research note](study.pdf) · [Zenodo report DOI 10.5281/zenodo.25528113](https://doi.org/10.5281/zenodo.25528113) · [Original experiment and walkthrough](https://digitrans.lu/blog/multilingual-rag-test-luxembourg/) · [Inspect all 60 hybrid pairs](https://digitrans.lu/downloads/multilingual-rag/paired-retrieval.csv)
 
 [Browse the paired questions and rankings on Hugging Face](https://huggingface.co/datasets/digitrans/multilingual-rag-benchmark). For a workplace application, see [BusinessAI’s guide to internal knowledge search](https://businessai.lu/solutions/digirag/ai-internal-knowledge-search/).
 

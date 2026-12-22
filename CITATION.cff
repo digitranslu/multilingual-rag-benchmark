@@ -1,5 +1,6 @@
 cff-version: 1.2.0
-message: Cite the benchmark version you used.
+message: Cite the technical report for the findings and include the benchmark version
+  you used.
 type: software
 title: Multilingual retrieval under paraphrase in English, French, German and Luxembourgish
 version: 1.0.0
@@ -24,3 +25,12 @@ keywords:
 - luxembourgish
 - bm25
 - benchmark
+preferred-citation:
+  type: report
+  authors:
+  - name: Digital Transformation Luxembourg Sàrl-s
+  title: Multilingual retrieval under paraphrase in English, French, German and Luxembourgish
+  year: 2026
+  version: 1.0.0
+  doi: 10.5281/zenodo.25528113
+  url: https://doi.org/10.5281/zenodo.25528113
