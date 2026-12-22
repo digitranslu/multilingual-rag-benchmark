@@ -6,6 +6,8 @@ This small, multilingual document retrieval benchmark has eight fictional one-pa
 
 [Read the research note](study.pdf) · [Original experiment and walkthrough](https://digitrans.lu/blog/multilingual-rag-test-luxembourg/) · [Inspect all 60 hybrid pairs](https://digitrans.lu/downloads/multilingual-rag/paired-retrieval.csv)
 
+[Browse the paired questions and rankings on Hugging Face](https://huggingface.co/datasets/digitrans/multilingual-rag-benchmark). For a workplace application, see [BusinessAI’s guide to internal knowledge search](https://businessai.lu/solutions/digirag/ai-internal-knowledge-search/).
+
 ## Run in under a minute
 
 Use Python 3.10+ from the repository root. No package installation, network access, model weights, paid API or account is required.
